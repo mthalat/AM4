@@ -3,7 +3,7 @@ services:
       name: fridge-genius
       runtime: node
       buildCommand: npm install
-      startCommand: npm start
+      startCommand: node server.js
       envVars:
         - key: GOOGLE_API_KEY
           sync: false
