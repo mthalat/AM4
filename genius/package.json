@@ -1,0 +1,12 @@
+{
+  "name": "fridge-genius",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "@google/generative-ai": "^0.24.0"
+  }
+}
